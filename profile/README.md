@@ -30,7 +30,7 @@ Kamu kaynağıyla yazılan kod, kamuya aittir. Bu yüzden:
 
 | Proje | Açıklama | Teknoloji | Durum |
 |---|---|---|---|
-| _yakında_ | İlk projelerimiz hazırlanıyor | — | 🛠️ Geliştiriliyor |
+| [kurum-desk](https://github.com/yildirimbelediyesi/kurum-desk) | Kurumlar için uzaktan destek uygulaması ([QuickDesk](https://github.com/barry-ran/QuickDesk) tabanlı) | C++, Qt | 🛠️ Geliştiriliyor |
 
 > Tüm depoları görmek için yukarıdaki **Repositories** sekmesine göz atın.
 
@@ -46,6 +46,12 @@ Bilgi İşlem Müdürlüğü'nde staj yapan öğrenciler, belediyenin gerçekten
 - 🔍 Kod incelemesi (code review), Git iş akışı, test ve dokümantasyon alışkanlığı
 - 🗂️ Adının commit geçmişinde yer aldığı, herkese gösterebileceğin bir portfolyo
 - 🤝 Deneyimli yazılımcılarla birebir çalışma
+
+**Stajyerlerimiz ne diyor?**
+
+Stajyerlerimizin yaptığı işler ve staj görüşleri [stajyerler](https://github.com/yildirimbelediyesi/stajyerler) deposunda. Görüşler yazan kişiye aittir.
+
+**Stajın başladı mı?** İlk katkın kendi sayfan olsun: [katılım rehberi](https://github.com/yildirimbelediyesi/stajyerler/blob/main/CONTRIBUTING.md).
 
 **Kimleri arıyoruz?**
 
