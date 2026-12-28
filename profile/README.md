@@ -31,6 +31,10 @@ Kamu kaynağıyla yazılan kod, kamuya aittir. Bu yüzden:
 | Proje | Açıklama | Teknoloji | Durum |
 |---|---|---|---|
 | [kurum-desk](https://github.com/yildirimbelediyesi/kurum-desk) | Kurumlar için uzaktan destek uygulaması ([QuickDesk](https://github.com/barry-ran/QuickDesk) tabanlı) | C++, Qt | 🛠️ Geliştiriliyor |
+| [kent-envanteri](https://github.com/yildirimbelediyesi/kent-envanteri) | Sokak fotoğraflarından dükkân, çöp kovası ve ATM envanteri çıkarır, haritada gösterir | Python, PostGIS, yapay zekâ | 🛠️ Geliştiriliyor |
+| [egitim-videosu-n8n](https://github.com/yildirimbelediyesi/egitim-videosu-n8n) | Kurum içi uygulamalar için konuşan anlatıcılı eğitim videoları üretir | n8n, Python, ComfyUI | 🛠️ Geliştiriliyor |
+| [belediye-hizmetleri-tarama](https://github.com/yildirimbelediyesi/belediye-hizmetleri-tarama) | turkiye.gov.tr'deki belediye hizmetlerini düzenli tarar, değişiklikleri gösterir | Python | 🛠️ Geliştiriliyor |
+| [isyeri-sure-yenileme-takibi](https://github.com/yildirimbelediyesi/isyeri-sure-yenileme-takibi) | Kiralık işyerlerinin sundurma süre yenilemelerini takip eder | Electron, PostgreSQL | 🛠️ Geliştiriliyor |
 
 > Tüm depoları görmek için yukarıdaki **Repositories** sekmesine göz atın.
 
